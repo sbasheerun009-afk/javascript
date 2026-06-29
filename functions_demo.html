@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=">
+    <title> Learn Functions</title>
+</head>
+<body>
+    <h1>Functions Examaple</h1>
+    <script>
+        console.log("hello")
+function greet(){
+    //code to execute 
+    console.log("WellCome students")
+}
+greet()
+function greeting(name){
+    console.log(`Hello ${name}`);
+}
+greeting("basheerun")
+
+//multiple parameters
+function add(a,b){
+    console.log(a+b);
+}
+add(12,18);
+
+//Return : it send back the value where the function is called
+function sub(a,b){
+    console.log(a-b);
+}
+let result = sub(10,5)
+console.log(result);
+
+
+function sub(a,b){
+    return(a-b);
+}
+let results = sub(10,5)
+console.log(result);
+
+//task : write a function  square of a number
+function square(a){
+    return (a*a);
+    console.log("Finished")
+}
+let res = square(5)
+console.log(res);
+
+
+function test(){
+    return "Hello"
+    console.log("this code will never execute");
+}
+let test1 = test()
+console.log(test1)
+
+//variable scopes : we can acess any where
+let college = "City";
+function showcollege(){
+    console.log(College)
+}
+
+
+//Local variable
+function ShowAge(){
+    let age = 22;
+    console.log(age);
+}
+ShowAge();
+//console.log(age) --> age is not deffined
+
+
+//Hoisting :
+//js moves declaration to the top before the execution
+var name1;
+console.log(name1)
+var name1 = "basheerun";
+
+//how js sees exactly
+//js moves declaration to the top before the execution
+// var name1;
+// console.log(name1)
+// var name1 = "basheerun";
+
+
+// console.log(age1)
+// let age1 = 20;
+
+//hoisting with const
+console.log()
+const city = "hyd"
+
+//hoisting with function
+greeting()
+function greeting(){
+    console.log("Hello")
+}
+//Hoisting with function expression
+// test2()
+// let test2 = function(){
+//     console.log("Hi")
+// }
+
+//create the function and find largest number of two nums
+//create function expression to caluclate area of circle
+
+
+
+//ARRAYS : collection of elements
+//collection of multiple values
+
+
+
+
+let arr = ["apple","banana","mango","True",3.14]
+//indexing :    0         1       2       3    4
+console.log(arr)
+// hear slicing doesnot support hear
+
+
+let numbers = [10,20,30,40,50]
+console.log(numbers[numbers.length-1])
+console.log(numbers.lenght)
+
+// modifing the elemnts 
+numbers[0] = 9
+console.log(numbers)
+
+//Traversing 
+//for i in list:
+//print(i)
+//traversal : visisting each and evry element 
+
+//using for loop 
+// let fruits = ["apple","banana","pine"]
+// for (i=0;i<fruit.length;i++){
+//     console.log(fruit[i]);
+// }
+//for ....of loop
+// for (let fruit of fruits){
+//     //fruite is storing the current element 
+//     console.log(fruit)
+
+// }
+
+let array = [10,20,30,40]
+let sum = 0
+for(i = 0;i < array.length; i++){
+    sum = sum+array[i]
+    console.log(sum)
+
+}
+//fine largest element
+numb = [10,50,60,90,5,95]
+let largest = arr[0]
+for(i=1;i<numb.length;i++){
+    if(numb[i]>largest){
+        largest = arr[i]
+    }
+}
+console.log(largest)
+numb.push(5)
+numb.push(15)
+numb.push(85)
+//push--adding element
+console.log(arr)
+
+// remove the first element
+// arr.pop();
+// console.log(pop)
+
+//Restoring the removed elements
+let removed  = array.pop()
+    console.log(removed)
+
+
+//remove the fisrt element
+let firstremoved = arr.shift();
+console.log(firstremoved);
+
+//add element at the bigningg
+arr.unshift(10);
+console.log(arr);
+
+
+//python --slicing
+//arr[start:end:step]
+//splice()--js
+//used for --1.adding,
+//2.del , 3.replacing elements
+
+//syntax:
+//Array.splice(startIndex,delete_Index,new_values)
+let veggies = ["Carrot","beetroot","Brinjel"]
+veggies.splice(1,1)
+console.log(veggies)
+veggies.splice(1,0,"bitter Guard")
+console.log(veggies)
+//replacing element
+veggies.splice(1,1,"Bottle gaurd")
+console.log(veggies)
+
+//SLICE -->create a copy of a portion of array
+//array.slice(start,end)
+
+let nums = [10,20,30,40,50]
+let store = nums.slice(0,3)
+console.log(store)
+// task : 
+let a = [10,20,30,40,50,60]
+let ab = a.slice(2,4)
+console.log(ab)
+
+
+//string :: sequence of character enclosed with '',"",``
+// let name2 = 'basheerun'
+// let name3 = "basheera"
+// let name4 = `ammu`
+
+
+
+//INDEXING in string : 
+let str = "hello"
+//         01234
+console.log(str[0])
+
+//string length
+console.log(str.length)
+//IMMUTABLE 
+str[0]="m"
+console.log(str)
+
+//travese over the string
+for(i=0;i<str.lenght;i++){
+    console.log(str[i])
+}
+//for ....of
+    for(let ch of str){
+        console.log(ch);
+    }
+///STRING METHODS:
+let firstName = "Basheerun"
+//console.log(firstName.toUppercase());
+console.log(firstName.toLowerCase());
+console.log(firstName.toUpperCase());
+
+
+
+//trim : it removes the xtra spaces in a string
+let hello = " Bye "
+console.log(hello.trim())
+
+
+//include()
+let course = "JavaScript"
+
+console.log(course.includes("Script"))
+
+//startswith()
+firstName.startsWith("B")
+console.log(firstName.startsWith("B"))
+
+//ENdswith()
+console.log(firstName.endsWith("n"))
+
+//indexoff:()
+console.log(firstName.indexOf("B"))
+//last indexof
+console.log(firstName.indexOf("n"))
+//replace
+let str1 = "I Love JavaScript"
+console.log(str1.replace("JavaScript","python"))
+console.log(str1)
+
+//replace all()
+let str2 = "cat dog cat"
+console.log(str2.replaceAll("cat","lion"));
+
+//slice
+console.log(course.slice(0,3));
+
+//substring:
+let str3 = "programming"
+console.log(str3.substring(3,8))
+
+//split():
+let str4 = "HTML, CSS , JS , REACT"
+console.log(str4.split(","))
+//charAt():
+console.log(str4.charAt(4))
+
+//concat():
+let first = "shaik"
+let last = "Basheerun"
+console.log(first + last)
+
+
+
+    </script>
+</body>
+</html>

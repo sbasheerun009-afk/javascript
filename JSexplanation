@@ -1,0 +1,51 @@
+<!-- 
+ Js-is a high level dynamic programming language
+ used to make web pages interactive 
+ or responsive
+ HTML -> Structure 
+ CSS -> Styling
+ JS -> Functionality
+
+ Exceution Flow:
+                Source Code
+                    |
+                Interpreted
+                    |
+                Machine Execute one 
+                line at a time with JIT(Just In Time compiler)
+                    |
+                Machine Code
+JIT Definition:Is a Technique where code is complied
+into machine code while the program is running
+->Innstead of compiling everything beforehand
+JIT Compiler:JIT Compiler Identifies Frequently Excuted code
+("HOT code")
+It complies that code into optimized machine code
+
+JavaScripit(V8 Engine in chrome and node.js)
+java-->jvm
+
+-->
+how JS works in browser:  
+
+HTML file
+|
+Browser
+|
+HTML parser
+|
+DOM created
+|
+Java script engine(js)  ex--v8
+|
+page updated
+
+
+
+
+interviwer ask diff rence
+
+VAR              LET               CONSTANT
+
+
+

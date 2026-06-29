@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Explanation</title>
+</head>
+<body>
+    <h1>Welcome to chlapathi</h1>
+    <!-- <button onclick="showMessage()">click me</button> -->
+     <script>
+        //variables:
+        //var,let,const---->keywords
+        // var a = 10;
+        // var account_num =223849 <! --it has high acess>
+       
+        let a = 10;
+        let b = 20;
+        console.log(a);
+        console.log(b);
+        const year=2005;
+        const pi = 3.14;
+        console.log(pi);
+        console.log(year);
+        var account_number=240097093;
+        console.log(account_number);
+
+        //Data types:
+        //1.string
+        let name = "basheerun";
+        console.log(typeof name);
+        //2.number
+        let num = 20;
+        console.log(typeof num);
+        //3.boolean
+        let isstudent = true;
+        console.log(typeof isstudent);
+        //4.undefined
+        let salary;
+        console.log(typeof salary);
+        //5.null
+        let data = null
+        console.log(typeof data);
+        //6.object
+        let student = {
+            name:"basheerun",
+            rollno:"5e5"
+        };
+
+
+        //operators:
+        let x = 10;
+        let y = 10;
+        console.log(x+y);
+        //assignment operators:
+        let d = 5;
+        d += 5
+        //comparission operator:
+        // <,>......
+        //===(strictlt equal to)
+        
+        console.log(x === y);
+        //Logical operator
+        // &&,|,!
+        
+        //prompt : 
+       //let number = prompt("enetr the number");
+       // console.log(number);
+
+
+       //let result = confirm("Are you sure?")
+       //console.log(result)
+       
+
+       //TEMPLATE Literal
+       let myname = "basheerun"
+       console.log("Hello" +myname)
+       console.log(`Hello ${myname}`)
+
+       //Task : take two numbers from user then perform addition,sub,mul,div  make sure to use template literals
+       let B = 10
+       let F = 5
+       add = B+F
+       sub = B-F
+       ans = add
+       ans1=sub
+       console.log(`add ${ans}`)
+       console.log(`sum ${ans1}`)
+       //CONDITIONAL STATEMENTS
+       // if statement
+       let age = 20;
+       if(age>= 18){
+        console.log("Eligible")
+        document.write("eligible")
+       }
+       //2.elif
+       let age2 = 20;
+       if(age>= 18){
+        document.write("eligible")
+       }
+       else {
+        console.log("Not eligible")
+        document.write("not eligible")
+       }
+
+       //else if ladder
+       let marks = 85
+       if (marks > 90){
+        console.log("Grade A")
+       }
+       else if(marks >= 80){
+        console.log("Grade B")
+      }
+       else if(marks > 45){
+        consol.log("Grade C")
+     }
+     else{
+        console.log("fail")
+     }
+       
+     //4.Switch statement
+     let day = 5
+     switch(day){
+        case 1:
+            console.log("Monday")
+            break;
+        case 2:
+            console.log("Thuesday")
+            break;
+        case 3:
+            console.log("Wednesday")
+            break;
+        default:
+            console.log("Invalid day")
+     }
+
+
+     //FOR loop
+     for(let i=0; i<=5; i++){
+        console.log(i)
+     }
+     //print multilication table of 7 by use template literals
+     n = 10
+     for(let i=1; i<=n;i++){
+        mul = 7 * i;
+        console.log(`7 X ${i} = ${mul}`);
+     }
+     //sum of all odd numbers from 5 -50
+     let sum = 0;
+     for(let i=1;i<=50;i+=2){
+            sum += i
+     }
+    console.log(sum)
+
+    //find factorial of 6
+    let fact=1;
+    for(let i=6; i>=1; i--){
+        fact*=i
+    }
+    console.log(fact)
+     
+    //While loop
+    //let i = 1;
+    //while(i<=5){
+    //console.log(i);
+        //i++;
+    //}
+    //DO -while 
+    //let password;
+    //do{
+       // password = prompt("enetr the password:")
+    //}while(password != 1234){
+       // console.log("Login successfully")
+    //}-->>
+    //while
+    //while(password != 1234);
+    //password = prompt("enter the passwprd")
+
+    //break
+    for(let i = 1;i<=10;i++){
+        if(i==5){
+            break;
+        }
+        console.log(i);
+    }
+    //Continue : it breaks current iteration...
+    for(let i = 1;i<10;i++){
+        if(i==5){
+            continue;
+        }
+        console.log(i)
+    }
+    //do the sum of first n numbers
+    let p = Number(prompt("enter the number"))
+    let total = 0
+    for (let i = 1; i<=n ; i++){
+        total+=i
+        console.log(total)
+    }
+    
+
+
+
+     </script>
+    
+    </body>
+</html>
