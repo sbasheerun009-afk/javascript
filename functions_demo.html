@@ -108,7 +108,7 @@ function greeting(){
 
 
 //ARRAYS : collection of elements
-//collection of multiple values
+//collection of multiple values stored in single values
 
 
 
@@ -293,7 +293,112 @@ console.log(str4.charAt(4))
 //concat():
 let first = "shaik"
 let last = "Basheerun"
-console.log(first + last)
+console.log(first.concat(" ",last));
+
+//object : collection of key,values pairs
+let student = {
+    name:"basheerun",
+    roll_no:5,
+    course:"MERN"
+};
+console.log(student)
+console.log(student.roll_no)
+console.log(student["course"])
+
+//add a new property
+student.city = "hyderbad"
+console.log(student.city)
+//update values
+student.roll_no=9;
+console.log(student.roll_no)
+//delete
+delete student.city;
+console.log(student);
+
+
+//task : create an object named as employee stire the details of employee 
+//update salary to 45000,remove his city
+// let Employee ={
+//     employee_name:"BASHEERUN",
+//     emp_salary:5000,
+//     emp_city:"Gunter",
+//     emp_age : 30,
+//     greet: function(){
+//         console.log("Welcome")
+
+//     }
+//     address:{
+//         city:"hyderbad",
+//         state:"TG",
+//         pincode:12234567
+//     }
+// };
+// Employee.greet()
+// console.log(Employee)
+// console.log(Employee.emp_salary = 45000)
+// delete Employee.emp_salary;
+// console.log(Employee)
+//Task:Create an object 
+//Named:Employee
+//store the details of employee
+//update the salary to 45000
+//remove his city
+//write a function expression inside 
+// the object and call it outside
+//add birth details in nested object 
+let employee = {
+    name: "Shannu",
+    id: 101,
+    salary: 40000,
+    city: "Chennai",
+    greet: function() {
+        console.log("Welcome");
+    },
+    //nested objects
+    address:{
+        city:"Hydrabad",
+        state:"TG",
+        pincode:123456
+
+    }
+};
+console.log(employee);
+employee.salary = 45000;
+delete employee.city;
+console.log(employee);
+employee.greet();
+
+
+//TRAVERSING over the object:
+let Employee = {
+    name :"raju",
+    emp_id:100,
+    city:"hyd"
+};
+//for ...in loop
+for(let key in Employee){
+    console.log(key,Employee[key])
+
+}
+//only keys
+console.log(Object.keys(Employee))
+console.log(Object.values(Employee))
+//in a list formate
+console.log(Object.entries(Employee))
+//for..of
+for(let [key,value] of Object.entries(Employee)){
+    console.log(key,value);
+};
+
+
+// //Escape characters
+// console.log("it\tme")
+// console.log("it\nme" )
+
+
+
+
+
 
 
 
