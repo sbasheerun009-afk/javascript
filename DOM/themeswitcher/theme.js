@@ -9,7 +9,5 @@ function black(){
 function white(){
     document.body.style.backgroundColor ="white";
     document.body.text.color="Black";
-    document.getElementById("heading").style.color="orange"
-
-     
+    document.getElementById("heading").style.color="orange"     
 }
