@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+    .circle {
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        margin: 10px;
+    }
+    .yellow { border: 5px solid yellow; }
+    .white { border: 5px solid cornsilk; }
+    body { background:white; }
+</style>
+</head>
+<body>
+    <button onclick="makeCircle('yellow')">Bulb on</button>
+    <button onclick="makeCircle('white')">Bulb off</button>
+    <div id="box"></div>
+
+    <script>
+        function makeCircle(color) {
+            // Cl
+            document.getElementById("box").innerHTML = "";
+            
+            let circle = document.createElement("div");
+            circle.className = "circle " + color;
+            document.getElementById("box").appendChild(circle);
+        }
+    </script>
+</body>
+</html>

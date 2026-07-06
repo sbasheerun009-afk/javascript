@@ -1,0 +1,104 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events Explanation</title>
+</head>
+<body>
+    -an event is an action performed by the user
+    or browser
+    examaples:
+    1.clicking a button
+    2.Typing in a textBox
+    3.moving the mouse
+    4.pressing a key
+    js listens to this events and performs
+    //common events
+    1.click - > user clicks an element
+    2.submit ->form is submitted
+    3.change->input value changes
+    4.keyup ->key is relased
+    5.keydown->key is pressed
+    6.mouseover ->mouseenters the elemnets
+    7.mouseout -> mouse leaves the elements
+    
+    <h1>Events Explanation</h1>
+    inline evenets
+    <button onclick = "showmessage()">click</button>
+
+
+
+
+    <script src="events.js"></script>
+
+</body>
+</html> 
+-->
+
+formvalidation.html <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form validation</title>
+</head>
+<body>
+    <form id="loginform">
+        <input
+        type="text"
+        placeholder="Enter username"
+        id="username"
+    /><br><br>
+    <input
+    type="password"
+    placeholder="Enter the password"
+    id="password"
+    /><br><br>
+    <input
+    type="number"
+    id="age"
+    placeholder="Enter the age"/>
+    <button>
+       login
+    </button>
+</form>
+ <script>
+    //select the elements
+    let form = document.getElementById("loginform")
+    let email = document.getElementById("email")
+    let age = document.getElementById("age")
+    form.addEventListener("submit",function(event){
+        event.preventDefault();
+        let username = document.getElementById("username").value ;
+        let password = document.getElementById("password").value ;
+        let email = document.getElementById("email").value ;
+        let age = document.getElementById("age").value ;
+
+        //email validation:
+        if(!email.includes("@"))
+           alert("Invalid mail")
+    
+        //Input validation:
+        if(username ==""  || password==""){
+            alert("Fill all the fields")
+            return;
+        };
+        //password validation:
+        if(password.length<8){
+            alert("password should be 8 characters")
+            return;
+        };
+        //Number validation:
+         if (age < 18){
+            alert("Age should 18 or above");
+            return;
+         };
+        alert("Login Successful")
+        console.log(email)
+        console.log(username)
+        console.log(password)
+    });
+    </script>
+</body>
+</html>
