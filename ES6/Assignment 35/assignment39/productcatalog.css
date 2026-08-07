@@ -1,3 +1,9 @@
 .card{
     border:1px solid black;
 }
+body{
+    background-color: rgb(90, 125, 120);
+}
+h1{
+    text-align: center;
+}

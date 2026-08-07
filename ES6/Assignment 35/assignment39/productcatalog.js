@@ -126,13 +126,8 @@ const electronicsBtn = document.getElementById("electronics");
 const stationeryBtn = document.getElementById("stationery");
 const accessoriesBtn = document.getElementById("accessories");
 
-// Function to Display Products
 function displayProducts(productList) {
-
-    // Clear old cards
     productContainer.innerHTML = "";
-
-    // Create cards
     productList.forEach((product) => {
 
         const card = document.createElement("div");
@@ -151,11 +146,8 @@ function displayProducts(productList) {
     });
 
 }
-
-// Display All Products
 displayProducts(products);
 
-// Search Products
 searchBox.addEventListener("input", function () {
 
     const searchText = searchBox.value.toLowerCase();
@@ -167,13 +159,9 @@ searchBox.addEventListener("input", function () {
     displayProducts(filteredProducts);
 
 });
-
-// All Button
 allBtn.addEventListener("click", function () {
     displayProducts(products);
 });
-
-// Electronics Button
 electronicsBtn.addEventListener("click", function () {
 
     const electronics = products.filter((product) => {
@@ -183,8 +171,6 @@ electronicsBtn.addEventListener("click", function () {
     displayProducts(electronics);
 
 });
-
-// Stationery Button
 stationeryBtn.addEventListener("click", function () {
 
     const stationery = products.filter((product) => {
@@ -194,8 +180,6 @@ stationeryBtn.addEventListener("click", function () {
     displayProducts(stationery);
 
 });
-
-// Accessories Button
 accessoriesBtn.addEventListener("click", function () {
 
     const accessories = products.filter((product) => {
